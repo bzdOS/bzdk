@@ -620,3 +620,9 @@ the measured numbers and an explicit list of what is known broken (earlier:
 `RELEASE-0.0.2.md`, `RELEASE-0.0.1.md`). Short version: it runs on one board,
 the hypervisor's roadmap for that board is done, and the instrumentation is
 the point.
+
+## Commercial work
+
+Need this on your board? I take fixed-scope engagements: one named device on
+one named board, with the acceptance measurement agreed before work starts.
+Details and contact: https://andrei.hubd.net
